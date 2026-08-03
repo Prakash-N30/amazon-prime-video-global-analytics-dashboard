@@ -1,13 +1,5 @@
-The dashboard provides an interactive overview of a movies and TV shows dataset, visualized in Power BI. It includes:
-
-Total Shows by Country – Geographic distribution of content.
-
-Movies vs TV Shows Split – 80.82% movies and 19.18% TV shows (7.81K vs 1.85K titles).
-
-Total Shows by Release Year – Trends in content production over time.
-
-Ratings Distribution – Breakdown by age ratings (e.g., 13+, 16+, PG-13).
-
-Genres by Total Shows – Most popular genres, including Drama, Comedy, and Animation/Kids.
-
-Dataset Summary – 9,655 total shows, 25 rating categories, 5,771 directors, 519 unique genres, spanning from 1920 to 2021.
+•	Built an interactive Power BI dashboard analyzing a dataset of 9,655 movies and TV shows spanning 1920–2021.
+•	Cleaned, transformed, and structured raw CSV data using Power Query and DAX for dashboard development.
+•	Performed exploratory data analysis (EDA) to identify trends, patterns, and anomalies across genres, ratings, release years, and countries.
+Designed interactive visualizations using slicers, KPIs, maps, and charts to deliver actionable business insights and recommendations.
+•	Created dynamic dashboards enabling efficient exploration of content distribution, ratings, and genre performance.
